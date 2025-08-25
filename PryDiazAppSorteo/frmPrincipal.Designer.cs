@@ -54,7 +54,7 @@
             // 
             // BtnRegistrar
             // 
-            BtnRegistrar.BackColor = Color.Silver;
+            BtnRegistrar.BackColor = Color.Gray;
             BtnRegistrar.Location = new Point(306, 310);
             BtnRegistrar.Name = "BtnRegistrar";
             BtnRegistrar.Size = new Size(168, 63);
